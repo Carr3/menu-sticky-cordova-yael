@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta http-equiv="X-UA-Compatible" content="IE=edge">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Menú Sticky - Apache Cordova y sus Plugins</title>
+  <link rel="stylesheet" href="style.css">
+
+  <!-- Fuente moderna -->
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;500;700&display=swap" rel="stylesheet">
+</head>
+
+<body>
+  <main class="main">
+    <!-- Menú lateral -->
+    <section class="menu" id="menu">
+      <button>=</button>
+      <div class="menu-content">
+        <h1>Apache Cordova</h1>
+        <ul>
+          <li><a href="#titulo1">¿Qué es Cordova?</a></li>
+          <li><a href="#titulo2">Plugin de Cámara</a></li>
+          <li><a href="#titulo3">Plugin de Geolocalización</a></li>
+          <li><a href="#titulo4">Plugin de Vibración</a></li>
+          <li><a href="#titulo5">Plugin de Notificaciones</a></li>
+          <li><a href="#titulo6">Conclusión</a></li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- Contenido principal -->
+    <section class="content">
+      <h2 id="titulo1">¿Qué es Apache Cordova?</h2>
+      <p>
+        Apache Cordova es una plataforma de desarrollo móvil que permite crear aplicaciones utilizando tecnologías web como HTML, CSS y JavaScript.
+        Su principal ventaja es que permite desplegar un mismo código en diferentes sistemas operativos, como Android, iOS o Windows, sin tener que desarrollar cada versión por separado.
+        Cordova utiliza un “contenedor web” que actúa como puente entre el código web y las funciones nativas del dispositivo, logrando una integración completa con la cámara, la ubicación, los sensores, la memoria y mucho más.
+      </p>
+
+      <h2 id="titulo2">Plugin de Cámara</h2>
+      <p>
+        El plugin de cámara permite acceder a la cámara del dispositivo directamente desde la aplicación.
+        Con este plugin, el usuario puede tomar fotografías o seleccionar imágenes desde la galería sin necesidad de salir de la app.  
+        Este plugin es muy usado en aplicaciones de redes sociales, formularios de registro o sistemas que requieren captura de evidencias.
+      </p>
+      <p><strong>Comando de instalación:</strong> <code>cordova plugin add cordova-plugin-camera</code></p>
+      <p><strong>Ejemplo de uso:</strong>  
+        Permite abrir la cámara con una sola línea de código y obtener la imagen en base64 para mostrarla en pantalla o guardarla en un servidor.
+      </p>
+
+      <h2 id="titulo3">Plugin de Geolocalización</h2>
+      <p>
+        El plugin de geolocalización de Cordova utiliza el GPS del dispositivo para obtener las coordenadas de latitud y longitud.
+        Gracias a él, las aplicaciones pueden ubicar al usuario en un mapa o mostrar información personalizada según su posición actual.
+        Es común verlo en apps de transporte, turismo, seguridad o delivery.
+      </p>
+      <p><strong>Comando de instalación:</strong> <code>cordova plugin add cordova-plugin-geolocation</code></p>
+      <p><strong>Ejemplo de uso:</strong>  
+        Muestra la ubicación actual del usuario con una simple llamada al método <code>navigator.geolocation.getCurrentPosition()</code>.
+      </p>
+
+      <h2 id="titulo4">Plugin de Vibración</h2>
+      <p>
+        Este plugin permite controlar la función de vibración del dispositivo.
+        Puede usarse para notificar al usuario sobre algún evento, error o alerta dentro de la aplicación sin necesidad de mostrar un mensaje visual.
+        Es muy útil en aplicaciones que requieren retroalimentación táctil, como juegos o notificaciones silenciosas.
+      </p>
+      <p><strong>Comando de instalación:</strong> <code>cordova plugin add cordova-plugin-vibration</code></p>
+      <p><strong>Ejemplo de uso:</strong>  
+        Se puede activar la vibración con <code>navigator.vibrate(1000)</code>, haciendo que el teléfono vibre durante 1 segundo.
+      </p>
+
+      <h2 id="titulo5">Plugin de Notificaciones</h2>
+      <p>
+        El plugin de notificaciones permite mostrar alertas, confirmaciones o mensajes emergentes dentro de la aplicación.
+        Es una herramienta que mejora la interacción con el usuario, ya que reemplaza los mensajes simples de JavaScript por cuadros de diálogo con diseño nativo.
+        También puede generar sonidos o vibraciones según la configuración del dispositivo.
+      </p>
+      <p><strong>Comando de instalación:</strong> <code>cordova plugin add cordova-plugin-dialogs</code></p>
+      <p><strong>Ejemplo de uso:</strong>  
+        Con <code>navigator.notification.alert("Hola, Cordova!")</code> se muestra un mensaje nativo en pantalla.
+      </p>
+
+      <h2 id="titulo6">Conclusión</h2>
+      <p>
+        Apache Cordova es una excelente opción para los desarrolladores que buscan crear aplicaciones móviles multiplataforma sin depender completamente de lenguajes nativos.
+        Sus plugins permiten aprovechar al máximo las capacidades del hardware del dispositivo, combinando la facilidad del desarrollo web con el poder de las funciones móviles.
+        Gracias a esto, Cordova sigue siendo una herramienta práctica, ligera y flexible para el desarrollo moderno de apps híbridas.
+      </p>
+    </section>
+  </main>
+
+  
+  <footer>
+    © 2025 | Desarrollado por <strong>Yael Martínez Carre</strong> - Matrícula: <strong>850152024</strong>
+  </footer>
+
+  <!-- Script para el menú móvil -->
+  <script>
+    const menu = document.getElementById('menu')
+    menu.addEventListener('click', () => {
+      menu.classList.toggle('menu-activo');
+    })
+  </script>
+</body>
+</html>
